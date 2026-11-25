@@ -4,7 +4,9 @@ Colorized directory listings for the Windows command prompt.
 
 ---
 
-<a href="https://www.twitch.tv/veganaiZe"><img src="https://github.com/veganaize/HotDIR/assets/7102064/911991a9-f199-4475-a66f-c893e939bd80" width="16px" /> Watch me improve this on Twitch!</a>
+[![build status](https://github.com/veganaiZe/HotDIR/actions/workflows/c-cpp.yml/badge.svg?event=push)](https://github.com/veganaize/HotDIR/actions/workflows/c-cpp.yml)
+[![Static Badge](https://img.shields.io/badge/liberapay-donate-yellow?logo=liberapay&logoColor=%23959da5&color=%23f6c915)](https://liberapay.com/veganaiZe/donate)
+[![Static Badge](https://img.shields.io/badge/twitch-watch-purple?logo=twitch&logoColor=%23959da5&color=%239147ff)](https://www.twitch.tv/veganaize)
 
 ---
 
@@ -37,5 +39,3 @@ Please make sure to update tests as appropriate.
 ## License
 
 [UNLICENSE](https://unlicense.org/) (Public Domain; No Warranty)
-
-[![build status](https://github.com/veganaiZe/HotDIR/actions/workflows/c-cpp.yml/badge.svg?event=push)](https://github.com/veganaize/HotDIR/actions/workflows/c-cpp.yml)
